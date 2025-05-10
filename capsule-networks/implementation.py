@@ -206,3 +206,4 @@ class MarginLoss(nn.Module):
         pos = one_hot * F.relu(self.m_pos - predictions) ** 2
         neg = (1 - one_hot) * F.relu(predictions - self.m_neg) ** 2
         return (pos + self.lam * neg).sum(dim=-1).mean()
+
