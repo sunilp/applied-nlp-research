@@ -189,3 +189,4 @@ class BiLSTMCRF(nn.Module):
 
         decoded = self.crf.decode(emissions, mask)
         return loss, decoded
+
