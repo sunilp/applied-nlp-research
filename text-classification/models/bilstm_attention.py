@@ -83,3 +83,4 @@ class BiLSTMAttention(nn.Module):
         lstm_out, _ = self.lstm(embedded)  # (batch, seq_len, hidden_dim)
         attended = self.attention(lstm_out, mask)  # (batch, hidden_dim)
         return self.fc(self.dropout(attended))
+
