@@ -163,3 +163,4 @@ class StreamProcessor:
     @property
     def stats(self) -> Dict[str, int]:
         return self._stats.copy()
+
