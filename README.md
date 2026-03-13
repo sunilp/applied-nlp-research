@@ -26,6 +26,11 @@ pip install -r requirements.txt
 
 Requires PyTorch >= 2.0 and Python >= 3.10.
 
+### Related Writing
+
+- [From NER Pipelines to LLM Agents](https://sunilprakash.com/writing/ner-to-agents/)
+- [Building NLP Pipelines Before Transformers Were Easy](https://sunilprakash.com/writing/nlp-before-transformers/)
+
 ## License
 
 Apache 2.0
